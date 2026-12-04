@@ -36,6 +36,15 @@ spec:
           meshConfig:
             ingressService: istio-gateway
             ingressSelector: gateway
+
+            meshMTLS:
+              minProtocolVersion: TLSV1_3
+
+            tlsDefaults:
+              minProtocolVersion: TLSV1_3
+              ecdhCurves:
+                - X25519MLKEM768
+
             defaultConfig:
               tracing:
                 zipkin:

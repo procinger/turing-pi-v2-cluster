@@ -8,7 +8,11 @@ spec:
   gateways:
     - istio-gateway/non-tls-gateway
   http:
-    - match:
+    - headers:
+        response:
+          set:
+            Strict-Transport-Security: "max-age=31536000"
+      match:
         - uri:
             prefix: /
       route:
