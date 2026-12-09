@@ -84,7 +84,7 @@ spec:
                   namespace: istio-gateway
     - repoURL: https://jaegertracing.github.io/helm-charts
       chart: jaeger
-      targetRevision: 4.20.1
+      targetRevision: 4.21.0
       helm:
         values: |
           query:
