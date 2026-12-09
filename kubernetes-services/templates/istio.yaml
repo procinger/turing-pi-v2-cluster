@@ -16,10 +16,10 @@ spec:
       jsonPointers:
         - /webhooks
   sources:
-    - repoURL: https://istio-release.storage.googleapis.com/charts
+    - repoURL: https://blob.istio.io/istio-release/charts
       chart: base
       targetRevision: 1.30.9
-    - repoURL: https://istio-release.storage.googleapis.com/charts
+    - repoURL: https://blob.istio.io/istio-release/charts
       chart: istiod
       helm:
         values: |

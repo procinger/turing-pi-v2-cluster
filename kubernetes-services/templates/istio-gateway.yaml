@@ -13,7 +13,7 @@ spec:
     namespace: istio-gateway
   project: kubernetes
   sources:
-    - repoURL: https://istio-release.storage.googleapis.com/charts
+    - repoURL: https://blob.istio.io/istio-release/charts
       chart: gateway
       targetRevision: 1.30.9
       helm:
