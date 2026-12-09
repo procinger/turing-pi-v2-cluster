@@ -15,7 +15,7 @@ spec:
   sources:
     - repoURL: https://blob.istio.io/istio-release/charts
       chart: gateway
-      targetRevision: 1.30.9
+      targetRevision: 1.32.1
       helm:
         values: |
           platform: ""

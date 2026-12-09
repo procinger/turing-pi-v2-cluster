@@ -18,7 +18,7 @@ spec:
   sources:
     - repoURL: https://blob.istio.io/istio-release/charts
       chart: base
-      targetRevision: 1.30.9
+      targetRevision: 1.32.1
     - repoURL: https://blob.istio.io/istio-release/charts
       chart: istiod
       helm:
@@ -49,7 +49,7 @@ spec:
               tracing:
                 zipkin:
                   address: "istio-system-jaeger-collector.istio-system:9411"
-      targetRevision: 1.30.9
+      targetRevision: 1.32.1
     - repoURL: https://kiali.org/helm-charts
       chart: kiali-server
       targetRevision: 2.35.0
