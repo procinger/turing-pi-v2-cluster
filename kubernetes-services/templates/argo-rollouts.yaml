@@ -13,7 +13,7 @@ spec:
   source:
     chart: argo-rollouts
     repoURL: https://argoproj.github.io/argo-helm
-    targetRevision: 2.44.2
+    targetRevision: 2.44.3
     helm:
       values: |
         controller:
